@@ -11,6 +11,10 @@
 
 ---
 
+## Aperçu
+
+![Widget JeeWhatsApp (données fictives)](docs/images/jeewhatsapp_widget.png)
+
 ## Description
 
 JeeWhatsApp permet d'envoyer et recevoir des messages WhatsApp directement depuis Jeedom,
